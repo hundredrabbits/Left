@@ -63,6 +63,7 @@ function Stats () {
 
   this.applySynonym = function () {
     if (!this.isSynonymsActive) { return }
+    this.isSynonymsActive = false
 
     // Replace the current word with the selected synonym
     left.replace_active_word_with(left.synonyms[left.selection.index % left.synonyms.length])
